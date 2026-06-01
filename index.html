@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Süni İntellekt Təlimi</title>
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ══════ HERO ══════ -->
+<main>
+<section class="hero">
+  <div class="hero-badge">Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzi · 2026</div>
+  <h1>
+    <span class="highlight">Süni İntellekt</span> Alətləri<br>
+    və Onların Tətbiqi
+  </h1>
+  <p class="hero-subtitle">
+    ChatGPT, Gemini və Claude - bu üç platformanın tam imkanları, alətləri
+    və hüquqi iş proseslərindəki tətbiq ssenariləri.
+  </p>
+
+  <div class="hero-pills">
+    <a class="pill pill-chatgpt" href="chatgpt.html">ChatGPT</a>
+    <a class="pill pill-gemini"  href="gemini.html">Gemini</a>
+    <a class="pill pill-claude"  href="claude-ai.html">Claude</a>
+    <a class="pill" style="border-color:rgba(88,88,88,0.5); color:var(--gold);" href="muqayise.html">Müqayisə</a>
+    <a class="pill" style="border-color:rgba(245,241,235,0.2); color:rgba(245,241,235,0.5);" href="is-ssenarileri.html">Senarilər</a>
+  </div>
+
+  <div class="scroll-hint">
+    <span>Bölmə seçin</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+</main>
+
+<script>
+window.addEventListener('scroll', () => {
+  const scrolled = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+  document.getElementById('progressBar').style.width = scrolled + '%';
+});
+</script>
+  
+<!-- ══════ NAV ══════ -->
+<nav>
+  <a class="nav-logo" href="index.html">Sİ Alətləri</a>
+  <div class="nav-items">
+    <a class="nav-item active"          href="index.html">Ana Səhifə</a>
+    <a class="nav-item"                 href="chatgpt.html">ChatGPT</a>
+    <a class="nav-item"                 href="gemini.html">Gemini</a>
+    <a class="nav-item"                 href="claude-ai.html">Claude AI</a>
+    <a class="nav-item"                 href="muqayise.html">Müqayisə</a>
+    <a class="nav-item"                 href="is-ssenarileri.html">İş Senariləri</a>
+    <a class="nav-item"                 href="tovsiyeler.html">Tövsiyələr</a>
+  </div>
+</nav>
+</body>
+</html>
